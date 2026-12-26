@@ -34,3 +34,7 @@ Next.js y Supabase, publicada en Vercel.
 ## Sobre este repositorio
 
 Presenta el proyecto. El código no está publicado.
+
+---
+
+Hecho por **[Tomás de la Uz](https://tomasdelauz.vercel.app)**. Más proyectos en [mi perfil](https://github.com/Tomidelauz).
